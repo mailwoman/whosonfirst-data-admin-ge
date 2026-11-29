@@ -9,6 +9,18 @@
     "geom:bbox":"44.91018,41.58717,44.91018,41.58717",
     "geom:latitude":41.58717,
     "geom:longitude":44.91018,
+    "gn:admin1_code":"68",
+    "gn:asciiname":"Mtisdziri",
+    "gn:country_code":"GE",
+    "gn:dem":396,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12109842,
+    "gn:latitude":41.58717,
+    "gn:longitude":44.91018,
+    "gn:modification_date":"2019-12-06",
+    "gn:name":"Mtisdziri",
+    "gn:timezone":"Asia/Tbilisi",
     "iso:country":"GE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108691281 (Gardabani), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12109842: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12109842"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895028089,
-    "wof:lastmodified":1795735070,
+    "wof:lastmodified":1795932512,
     "wof:name":"Mtisdziri",
     "wof:parent_id":1108691281,
     "wof:placetype":"locality",

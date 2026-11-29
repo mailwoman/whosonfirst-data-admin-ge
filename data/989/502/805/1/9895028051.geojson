@@ -9,6 +9,18 @@
     "geom:bbox":"43.07669,42.20698,43.07669,42.20698",
     "geom:latitude":42.20698,
     "geom:longitude":43.07669,
+    "gn:admin1_code":"66",
+    "gn:asciiname":"Sasakhle",
+    "gn:country_code":"GE",
+    "gn:dem":365,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12109770,
+    "gn:latitude":42.20698,
+    "gn:longitude":43.07669,
+    "gn:modification_date":"2019-12-06",
+    "gn:name":"Sasakhle",
+    "gn:timezone":"Asia/Tbilisi",
     "iso:country":"GE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108691375 (Terjola), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12109770: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12109770"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895028051,
-    "wof:lastmodified":1795735070,
+    "wof:lastmodified":1795932512,
     "wof:name":"Sasakhle",
     "wof:parent_id":1108691375,
     "wof:placetype":"locality",

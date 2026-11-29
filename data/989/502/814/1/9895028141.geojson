@@ -9,6 +9,18 @@
     "geom:bbox":"42.88065,41.59361,42.88065,41.59361",
     "geom:latitude":41.59361,
     "geom:longitude":42.88065,
+    "gn:admin1_code":"72",
+    "gn:asciiname":"Abatkhevi",
+    "gn:country_code":"GE",
+    "gn:dem":1350,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12109932,
+    "gn:latitude":41.59361,
+    "gn:longitude":42.88065,
+    "gn:modification_date":"2026-01-22",
+    "gn:name":"Abatkhevi",
+    "gn:timezone":"Asia/Tbilisi",
     "iso:country":"GE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108691245 (Akhaltsikhe), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12109932: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12109932"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895028141,
-    "wof:lastmodified":1795735070,
+    "wof:lastmodified":1795932512,
     "wof:name":"Abatkhevi",
     "wof:parent_id":1108691245,
     "wof:placetype":"locality",

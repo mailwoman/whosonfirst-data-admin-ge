@@ -9,6 +9,18 @@
     "geom:bbox":"44.41252,41.86649,44.41252,41.86649",
     "geom:latitude":41.86649,
     "geom:longitude":44.41252,
+    "gn:admin1_code":"73",
+    "gn:asciiname":"Shua Ubani",
+    "gn:country_code":"GE",
+    "gn:dem":733,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12109949,
+    "gn:latitude":41.86649,
+    "gn:longitude":44.41252,
+    "gn:modification_date":"2020-01-11",
+    "gn:name":"Shua Ubani",
+    "gn:timezone":"Asia/Tbilisi",
     "iso:country":"GE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108691297 (Kaspi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12109949: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12109949"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895028149,
-    "wof:lastmodified":1795735070,
+    "wof:lastmodified":1795932512,
     "wof:name":"Shua Ubani",
     "wof:parent_id":1108691297,
     "wof:placetype":"locality",

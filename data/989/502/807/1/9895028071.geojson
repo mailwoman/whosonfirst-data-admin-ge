@@ -9,6 +9,18 @@
     "geom:bbox":"45.3747,41.9847,45.3747,41.9847",
     "geom:latitude":41.9847,
     "geom:longitude":45.3747,
+    "gn:admin1_code":"67",
+    "gn:asciiname":"Khveliandro",
+    "gn:country_code":"GE",
+    "gn:dem":517,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12109810,
+    "gn:latitude":41.9847,
+    "gn:longitude":45.3747,
+    "gn:modification_date":"2019-12-06",
+    "gn:name":"Khveliandro",
+    "gn:timezone":"Asia/Tbilisi",
     "iso:country":"GE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108691247 (Akhmeta), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12109810: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12109810"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895028071,
-    "wof:lastmodified":1795735070,
+    "wof:lastmodified":1795932512,
     "wof:name":"Khveliandro",
     "wof:parent_id":1108691247,
     "wof:placetype":"locality",

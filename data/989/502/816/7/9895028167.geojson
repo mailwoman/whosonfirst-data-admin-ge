@@ -9,6 +9,20 @@
     "geom:bbox":"44.92712,41.70361,44.92712,41.70361",
     "geom:latitude":41.70361,
     "geom:longitude":44.92712,
+    "gn:admin1_code":"51",
+    "gn:admin2_code":"13132123",
+    "gn:asciiname":"Tetrikhevi Settlement",
+    "gn:country_code":"GE",
+    "gn:dem":549,
+    "gn:elevation":564,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13132122,
+    "gn:latitude":41.70361,
+    "gn:longitude":44.92712,
+    "gn:modification_date":"2025-07-10",
+    "gn:name":"Tetrikhevi Settlement",
+    "gn:timezone":"Asia/Tbilisi",
     "iso:country":"GE",
     "mailwoman:sources":[
         {
@@ -29,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 1108805945 (Tbilisi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13132122: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13132122"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +72,7 @@
         }
     ],
     "wof:id":9895028167,
-    "wof:lastmodified":1795735070,
+    "wof:lastmodified":1795932512,
     "wof:name":"Tetrikhevi Settlement",
     "wof:parent_id":1108805945,
     "wof:placetype":"locality",

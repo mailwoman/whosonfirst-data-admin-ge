@@ -9,6 +9,18 @@
     "geom:bbox":"43.56417,42.05198,43.56417,42.05198",
     "geom:latitude":42.05198,
     "geom:longitude":43.56417,
+    "gn:admin1_code":"73",
+    "gn:asciiname":"Odzisi",
+    "gn:country_code":"GE",
+    "gn:dem":824,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12109967,
+    "gn:latitude":42.05198,
+    "gn:longitude":43.56417,
+    "gn:modification_date":"2020-01-11",
+    "gn:name":"Odzisi",
+    "gn:timezone":"Asia/Tbilisi",
     "iso:country":"GE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108691305 (Khashuri), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12109967: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12109967"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895028160,
-    "wof:lastmodified":1795735070,
+    "wof:lastmodified":1795932512,
     "wof:name":"Odzisi",
     "wof:parent_id":1108691305,
     "wof:placetype":"locality",

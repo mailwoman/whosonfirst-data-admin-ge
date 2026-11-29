@@ -9,7 +9,19 @@
     "geom:bbox":"44.763,41.802,44.763,41.802",
     "geom:latitude":41.802,
     "geom:longitude":44.763,
+    "gn:admin1_code":"51",
+    "gn:asciiname":"Zurgovana",
+    "gn:country_code":"GE",
+    "gn:dem":481,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12109752,
+    "gn:latitude":41.802,
+    "gn:longitude":44.763,
+    "gn:modification_date":"2026-05-16",
+    "gn:name":"Zurgovana",
     "gn:population":131,
+    "gn:timezone":"Asia/Tbilisi",
     "iso:country":"GE",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 1108805945 (Tbilisi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12109752: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12109752"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +71,7 @@
         }
     ],
     "wof:id":9895028042,
-    "wof:lastmodified":1795735070,
+    "wof:lastmodified":1795932512,
     "wof:name":"Zurgovana",
     "wof:parent_id":1108805945,
     "wof:placetype":"locality",

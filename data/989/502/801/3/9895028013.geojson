@@ -9,7 +9,20 @@
     "geom:bbox":"41.93946,41.59948,41.93946,41.59948",
     "geom:latitude":41.59948,
     "geom:longitude":41.93946,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"614073",
+    "gn:asciiname":"Keda",
+    "gn:country_code":"GE",
+    "gn:dem":291,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA2",
+    "gn:geonameid":614080,
+    "gn:latitude":41.59948,
+    "gn:longitude":41.93946,
+    "gn:modification_date":"2025-08-10",
+    "gn:name":"Keda",
     "gn:population":1055,
+    "gn:timezone":"Asia/Tbilisi",
     "iso:country":"GE",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1108691301 (Keda), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 614080: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/614080"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895028013,
-    "wof:lastmodified":1795735070,
+    "wof:lastmodified":1795932512,
     "wof:name":"Keda",
     "wof:parent_id":1108691301,
     "wof:placetype":"locality",

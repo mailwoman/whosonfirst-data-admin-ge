@@ -9,6 +9,18 @@
     "geom:bbox":"42.37675,42.4571,42.37675,42.4571",
     "geom:latitude":42.4571,
     "geom:longitude":42.37675,
+    "gn:admin1_code":"71",
+    "gn:asciiname":"kan'on Martvili",
+    "gn:country_code":"GE",
+    "gn:dem":283,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13286813,
+    "gn:latitude":42.4571,
+    "gn:longitude":42.37675,
+    "gn:modification_date":"2025-04-16",
+    "gn:name":"kan'on Martvili",
+    "gn:timezone":"Asia/Tbilisi",
     "iso:country":"GE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108691333 (Martvili), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13286813: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13286813"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895028170,
-    "wof:lastmodified":1795735070,
+    "wof:lastmodified":1795932512,
     "wof:name":"kan'on Martvili",
     "wof:parent_id":1108691333,
     "wof:placetype":"locality",

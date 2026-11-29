@@ -9,6 +9,18 @@
     "geom:bbox":"41.52383,42.58633,41.52383,42.58633",
     "geom:latitude":42.58633,
     "geom:longitude":41.52383,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Meore Gudava",
+    "gn:country_code":"GE",
+    "gn:dem":12,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13408137,
+    "gn:latitude":42.58633,
+    "gn:longitude":41.52383,
+    "gn:modification_date":"2025-07-17",
+    "gn:name":"Meore Gudava",
+    "gn:timezone":"Asia/Tbilisi",
     "iso:country":"GE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108691279 (Gali), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13408137: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13408137"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895028175,
-    "wof:lastmodified":1795735070,
+    "wof:lastmodified":1795932512,
     "wof:name":"Meore Gudava",
     "wof:parent_id":1108691279,
     "wof:placetype":"locality",

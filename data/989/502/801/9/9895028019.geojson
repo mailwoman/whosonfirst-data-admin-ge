@@ -9,6 +9,18 @@
     "geom:bbox":"41.64522,41.60103,41.64522,41.60103",
     "geom:latitude":41.60103,
     "geom:longitude":41.64522,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Shavlidzeebi",
+    "gn:country_code":"GE",
+    "gn:dem":27,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12109706,
+    "gn:latitude":41.60103,
+    "gn:longitude":41.64522,
+    "gn:modification_date":"2019-12-06",
+    "gn:name":"Shavlidzeebi",
+    "gn:timezone":"Asia/Tbilisi",
     "iso:country":"GE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108691309 (Khelvachauri), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12109706: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12109706"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895028019,
-    "wof:lastmodified":1795735070,
+    "wof:lastmodified":1795932512,
     "wof:name":"Shavlidzeebi",
     "wof:parent_id":1108691309,
     "wof:placetype":"locality",

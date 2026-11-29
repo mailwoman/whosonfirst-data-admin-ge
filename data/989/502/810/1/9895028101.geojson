@@ -9,6 +9,18 @@
     "geom:bbox":"44.83623,41.43125,44.83623,41.43125",
     "geom:latitude":41.43125,
     "geom:longitude":44.83623,
+    "gn:admin1_code":"68",
+    "gn:asciiname":"Norgiuli",
+    "gn:country_code":"GE",
+    "gn:dem":371,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12109867,
+    "gn:latitude":41.43125,
+    "gn:longitude":44.83623,
+    "gn:modification_date":"2019-12-06",
+    "gn:name":"Norgiuli",
+    "gn:timezone":"Asia/Tbilisi",
     "iso:country":"GE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108691331 (Marneuli), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12109867: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12109867"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895028101,
-    "wof:lastmodified":1795735070,
+    "wof:lastmodified":1795932512,
     "wof:name":"Norgiuli",
     "wof:parent_id":1108691331,
     "wof:placetype":"locality",

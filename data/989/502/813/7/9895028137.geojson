@@ -9,6 +9,18 @@
     "geom:bbox":"43.26023,41.3392,43.26023,41.3392",
     "geom:latitude":41.3392,
     "geom:longitude":43.26023,
+    "gn:admin1_code":"72",
+    "gn:asciiname":"Mirashkhani",
+    "gn:country_code":"GE",
+    "gn:dem":1333,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12109927,
+    "gn:latitude":41.3392,
+    "gn:longitude":43.26023,
+    "gn:modification_date":"2019-12-06",
+    "gn:name":"Mirashkhani",
+    "gn:timezone":"Asia/Tbilisi",
     "iso:country":"GE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108691243 (Akhalkalaki), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12109927: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12109927"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895028137,
-    "wof:lastmodified":1795735070,
+    "wof:lastmodified":1795932512,
     "wof:name":"Mirashkhani",
     "wof:parent_id":1108691243,
     "wof:placetype":"locality",

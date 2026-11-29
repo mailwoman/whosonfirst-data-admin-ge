@@ -9,6 +9,18 @@
     "geom:bbox":"43.6329,41.95383,43.6329,41.95383",
     "geom:latitude":41.95383,
     "geom:longitude":43.6329,
+    "gn:admin1_code":"73",
+    "gn:asciiname":"Narujebi",
+    "gn:country_code":"GE",
+    "gn:dem":940,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12109965,
+    "gn:latitude":41.95383,
+    "gn:longitude":43.6329,
+    "gn:modification_date":"2020-01-11",
+    "gn:name":"Narujebi",
+    "gn:timezone":"Asia/Tbilisi",
     "iso:country":"GE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108691305 (Khashuri), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12109965: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12109965"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895028158,
-    "wof:lastmodified":1795735070,
+    "wof:lastmodified":1795932512,
     "wof:name":"Narujebi",
     "wof:parent_id":1108691305,
     "wof:placetype":"locality",

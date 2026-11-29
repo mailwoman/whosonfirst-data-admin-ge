@@ -9,6 +9,18 @@
     "geom:bbox":"44.92452,42.19523,44.92452,42.19523",
     "geom:latitude":42.19523,
     "geom:longitude":44.92452,
+    "gn:admin1_code":"69",
+    "gn:asciiname":"Ivliantgori",
+    "gn:country_code":"GE",
+    "gn:dem":1653,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12109887,
+    "gn:latitude":42.19523,
+    "gn:longitude":44.92452,
+    "gn:modification_date":"2019-12-06",
+    "gn:name":"Ivliantgori",
+    "gn:timezone":"Asia/Tbilisi",
     "iso:country":"GE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108691381 (Tianeti), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12109887: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12109887"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895028114,
-    "wof:lastmodified":1795735070,
+    "wof:lastmodified":1795932512,
     "wof:name":"Ivliantgori",
     "wof:parent_id":1108691381,
     "wof:placetype":"locality",

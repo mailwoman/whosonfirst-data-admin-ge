@@ -9,6 +9,18 @@
     "geom:bbox":"45.99714,41.90216,45.99714,41.90216",
     "geom:latitude":41.90216,
     "geom:longitude":45.99714,
+    "gn:admin1_code":"67",
+    "gn:asciiname":"Shorokhi",
+    "gn:country_code":"GE",
+    "gn:dem":437,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12109830,
+    "gn:latitude":41.90216,
+    "gn:longitude":45.99714,
+    "gn:modification_date":"2020-01-11",
+    "gn:name":"Shorokhi",
+    "gn:timezone":"Asia/Tbilisi",
     "iso:country":"GE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108691321 (Kvareli), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12109830: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12109830"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895028084,
-    "wof:lastmodified":1795735070,
+    "wof:lastmodified":1795932512,
     "wof:name":"Shorokhi",
     "wof:parent_id":1108691321,
     "wof:placetype":"locality",

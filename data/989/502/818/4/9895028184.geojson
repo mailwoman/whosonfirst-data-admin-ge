@@ -9,7 +9,19 @@
     "geom:bbox":"41.70515,43.10756,41.70515,43.10756",
     "geom:latitude":43.10756,
     "geom:longitude":41.70515,
+    "gn:admin1_code":"02",
+    "gn:asciiname":"Azhara",
+    "gn:country_code":"GE",
+    "gn:dem":603,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13607789,
+    "gn:latitude":43.10756,
+    "gn:longitude":41.70515,
+    "gn:modification_date":"2026-03-22",
+    "gn:name":"Azhara",
     "gn:population":196,
+    "gn:timezone":"Asia/Tbilisi",
     "iso:country":"GE",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108691287 (Gulripshi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13607789: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13607789"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895028184,
-    "wof:lastmodified":1795735070,
+    "wof:lastmodified":1795932512,
     "wof:name":"Azhara",
     "wof:parent_id":1108691287,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"43.18963,41.99913,43.18963,41.99913",
     "geom:latitude":41.99913,
     "geom:longitude":43.18963,
+    "gn:admin1_code":"66",
+    "gn:asciiname":"Ghudumekedi",
+    "gn:country_code":"GE",
+    "gn:dem":463,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12109803,
+    "gn:latitude":41.99913,
+    "gn:longitude":43.18963,
+    "gn:modification_date":"2019-12-06",
+    "gn:name":"Ghudumekedi",
+    "gn:timezone":"Asia/Tbilisi",
     "iso:country":"GE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108691303 (Kharagauli), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12109803: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12109803"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895028065,
-    "wof:lastmodified":1795735070,
+    "wof:lastmodified":1795932512,
     "wof:name":"Ghudumekedi",
     "wof:parent_id":1108691303,
     "wof:placetype":"locality",

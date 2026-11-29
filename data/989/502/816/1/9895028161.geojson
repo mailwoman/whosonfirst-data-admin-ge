@@ -9,6 +9,18 @@
     "geom:bbox":"43.72404,42.00236,43.72404,42.00236",
     "geom:latitude":42.00236,
     "geom:longitude":43.72404,
+    "gn:admin1_code":"73",
+    "gn:asciiname":"Akhalsheni",
+    "gn:country_code":"GE",
+    "gn:dem":668,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12109970,
+    "gn:latitude":42.00236,
+    "gn:longitude":43.72404,
+    "gn:modification_date":"2020-01-11",
+    "gn:name":"Akhalsheni",
+    "gn:timezone":"Asia/Tbilisi",
     "iso:country":"GE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108691305 (Khashuri), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12109970: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12109970"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895028161,
-    "wof:lastmodified":1795735070,
+    "wof:lastmodified":1795932512,
     "wof:name":"Akhalsheni",
     "wof:parent_id":1108691305,
     "wof:placetype":"locality",

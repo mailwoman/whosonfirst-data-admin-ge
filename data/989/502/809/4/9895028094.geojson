@@ -9,6 +9,18 @@
     "geom:bbox":"44.02881,41.44567,44.02881,41.44567",
     "geom:latitude":41.44567,
     "geom:longitude":44.02881,
+    "gn:admin1_code":"68",
+    "gn:asciiname":"Meore Salamaleiki",
+    "gn:country_code":"GE",
+    "gn:dem":1522,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12109849,
+    "gn:latitude":41.44567,
+    "gn:longitude":44.02881,
+    "gn:modification_date":"2019-12-06",
+    "gn:name":"Meore Salamaleiki",
+    "gn:timezone":"Asia/Tbilisi",
     "iso:country":"GE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108691273 (Dmanisi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12109849: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12109849"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895028094,
-    "wof:lastmodified":1795735070,
+    "wof:lastmodified":1795932512,
     "wof:name":"Meore Salamaleiki",
     "wof:parent_id":1108691273,
     "wof:placetype":"locality",

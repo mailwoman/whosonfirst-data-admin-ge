@@ -9,6 +9,18 @@
     "geom:bbox":"45.18582,41.46566,45.18582,41.46566",
     "geom:latitude":41.46566,
     "geom:longitude":45.18582,
+    "gn:admin1_code":"68",
+    "gn:asciiname":"Mzianeti",
+    "gn:country_code":"GE",
+    "gn:dem":309,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12109844,
+    "gn:latitude":41.46566,
+    "gn:longitude":45.18582,
+    "gn:modification_date":"2019-12-06",
+    "gn:name":"Mzianeti",
+    "gn:timezone":"Asia/Tbilisi",
     "iso:country":"GE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108691281 (Gardabani), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12109844: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12109844"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895028090,
-    "wof:lastmodified":1795735070,
+    "wof:lastmodified":1795932512,
     "wof:name":"Mzianeti",
     "wof:parent_id":1108691281,
     "wof:placetype":"locality",

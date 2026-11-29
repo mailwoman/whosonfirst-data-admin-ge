@@ -9,6 +9,18 @@
     "geom:bbox":"46.21194,41.84026,46.21194,41.84026",
     "geom:latitude":41.84026,
     "geom:longitude":46.21194,
+    "gn:admin1_code":"67",
+    "gn:asciiname":"Zemo Gurgeniani",
+    "gn:country_code":"GE",
+    "gn:dem":399,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12119808,
+    "gn:latitude":41.84026,
+    "gn:longitude":46.21194,
+    "gn:modification_date":"2020-01-11",
+    "gn:name":"Zemo Gurgeniani",
+    "gn:timezone":"Asia/Tbilisi",
     "iso:country":"GE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108691323 (Lagodekhi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12119808: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12119808"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895028164,
-    "wof:lastmodified":1795735070,
+    "wof:lastmodified":1795932512,
     "wof:name":"Zemo Gurgeniani",
     "wof:parent_id":1108691323,
     "wof:placetype":"locality",

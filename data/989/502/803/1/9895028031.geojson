@@ -9,6 +9,18 @@
     "geom:bbox":"41.5889,41.57706,41.5889,41.57706",
     "geom:latitude":41.57706,
     "geom:longitude":41.5889,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Avgia",
+    "gn:country_code":"GE",
+    "gn:dem":117,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12109729,
+    "gn:latitude":41.57706,
+    "gn:longitude":41.5889,
+    "gn:modification_date":"2019-12-06",
+    "gn:name":"Avgia",
+    "gn:timezone":"Asia/Tbilisi",
     "iso:country":"GE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108691309 (Khelvachauri), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12109729: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12109729"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895028031,
-    "wof:lastmodified":1795735070,
+    "wof:lastmodified":1795932512,
     "wof:name":"Avgia",
     "wof:parent_id":1108691309,
     "wof:placetype":"locality",

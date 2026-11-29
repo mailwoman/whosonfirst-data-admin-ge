@@ -9,6 +9,18 @@
     "geom:bbox":"43.5439,42.79851,43.5439,42.79851",
     "geom:latitude":42.79851,
     "geom:longitude":43.5439,
+    "gn:admin1_code":"70",
+    "gn:asciiname":"Gona",
+    "gn:country_code":"GE",
+    "gn:dem":1695,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12109904,
+    "gn:latitude":42.79851,
+    "gn:longitude":43.5439,
+    "gn:modification_date":"2019-12-06",
+    "gn:name":"Gona",
+    "gn:timezone":"Asia/Tbilisi",
     "iso:country":"GE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108691345 (Oni), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12109904: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12109904"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895028126,
-    "wof:lastmodified":1795735070,
+    "wof:lastmodified":1795932512,
     "wof:name":"Gona",
     "wof:parent_id":1108691345,
     "wof:placetype":"locality",

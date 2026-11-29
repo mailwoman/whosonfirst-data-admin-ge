@@ -9,7 +9,19 @@
     "geom:bbox":"44.76674,41.81724,44.76674,41.81724",
     "geom:latitude":41.81724,
     "geom:longitude":44.76674,
+    "gn:admin1_code":"69",
+    "gn:asciiname":"Koshigora",
+    "gn:country_code":"GE",
+    "gn:dem":417,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13645280,
+    "gn:latitude":41.81724,
+    "gn:longitude":44.76674,
+    "gn:modification_date":"2026-05-16",
+    "gn:name":"Koshigora",
     "gn:population":23,
+    "gn:timezone":"Asia/Tbilisi",
     "iso:country":"GE",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 1108805945 (Tbilisi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13645280: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13645280"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +71,7 @@
         }
     ],
     "wof:id":9895028185,
-    "wof:lastmodified":1795735070,
+    "wof:lastmodified":1795932512,
     "wof:name":"Koshigora",
     "wof:parent_id":1108805945,
     "wof:placetype":"locality",

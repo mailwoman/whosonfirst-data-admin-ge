@@ -9,6 +9,18 @@
     "geom:bbox":"43.31234,41.43506,43.31234,41.43506",
     "geom:latitude":41.43506,
     "geom:longitude":43.31234,
+    "gn:admin1_code":"72",
+    "gn:asciiname":"Pia",
+    "gn:country_code":"GE",
+    "gn:dem":1172,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12109928,
+    "gn:latitude":41.43506,
+    "gn:longitude":43.31234,
+    "gn:modification_date":"2019-12-06",
+    "gn:name":"Pia",
+    "gn:timezone":"Asia/Tbilisi",
     "iso:country":"GE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108691251 (Aspindza), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12109928: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12109928"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895028138,
-    "wof:lastmodified":1795735070,
+    "wof:lastmodified":1795932512,
     "wof:name":"Pia",
     "wof:parent_id":1108691251,
     "wof:placetype":"locality",

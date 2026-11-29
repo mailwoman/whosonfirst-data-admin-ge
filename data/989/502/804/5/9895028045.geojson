@@ -9,6 +9,18 @@
     "geom:bbox":"42.89558,41.99582,42.89558,41.99582",
     "geom:latitude":41.99582,
     "geom:longitude":42.89558,
+    "gn:admin1_code":"66",
+    "gn:asciiname":"Alismereti",
+    "gn:country_code":"GE",
+    "gn:dem":492,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12109761,
+    "gn:latitude":41.99582,
+    "gn:longitude":42.89558,
+    "gn:modification_date":"2019-12-06",
+    "gn:name":"Alismereti",
+    "gn:timezone":"Asia/Tbilisi",
     "iso:country":"GE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108691255 (Bagdati), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12109761: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12109761"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895028045,
-    "wof:lastmodified":1795735070,
+    "wof:lastmodified":1795932512,
     "wof:name":"Alismereti",
     "wof:parent_id":1108691255,
     "wof:placetype":"locality",

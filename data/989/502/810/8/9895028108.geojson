@@ -9,6 +9,18 @@
     "geom:bbox":"44.84768,42.0755,44.84768,42.0755",
     "geom:latitude":42.0755,
     "geom:longitude":44.84768,
+    "gn:admin1_code":"69",
+    "gn:asciiname":"Migriaulebi",
+    "gn:country_code":"GE",
+    "gn:dem":1000,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12109880,
+    "gn:latitude":42.0755,
+    "gn:longitude":44.84768,
+    "gn:modification_date":"2019-12-06",
+    "gn:name":"Migriaulebi",
+    "gn:timezone":"Asia/Tbilisi",
     "iso:country":"GE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108691275 (Dusheti), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12109880: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12109880"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895028108,
-    "wof:lastmodified":1795735070,
+    "wof:lastmodified":1795932512,
     "wof:name":"Migriaulebi",
     "wof:parent_id":1108691275,
     "wof:placetype":"locality",

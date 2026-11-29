@@ -9,6 +9,18 @@
     "geom:bbox":"43.29415,41.45987,43.29415,41.45987",
     "geom:latitude":41.45987,
     "geom:longitude":43.29415,
+    "gn:admin1_code":"72",
+    "gn:asciiname":"Gelsunda",
+    "gn:country_code":"GE",
+    "gn:dem":1154,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12109929,
+    "gn:latitude":41.45987,
+    "gn:longitude":43.29415,
+    "gn:modification_date":"2019-12-06",
+    "gn:name":"Gelsunda",
+    "gn:timezone":"Asia/Tbilisi",
     "iso:country":"GE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108691251 (Aspindza), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12109929: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12109929"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895028139,
-    "wof:lastmodified":1795735070,
+    "wof:lastmodified":1795932512,
     "wof:name":"Gelsunda",
     "wof:parent_id":1108691251,
     "wof:placetype":"locality",

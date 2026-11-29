@@ -9,6 +9,18 @@
     "geom:bbox":"44.11503,42.03756,44.11503,42.03756",
     "geom:latitude":42.03756,
     "geom:longitude":44.11503,
+    "gn:admin1_code":"73",
+    "gn:asciiname":"Rekha",
+    "gn:country_code":"GE",
+    "gn:dem":646,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13447741,
+    "gn:latitude":42.03756,
+    "gn:longitude":44.11503,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Rekha",
+    "gn:timezone":"Asia/Tbilisi",
     "iso:country":"GE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108691283 (Gori), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13447741: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13447741"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895028182,
-    "wof:lastmodified":1795735070,
+    "wof:lastmodified":1795932512,
     "wof:name":"Rekha",
     "wof:parent_id":1108691283,
     "wof:placetype":"locality",

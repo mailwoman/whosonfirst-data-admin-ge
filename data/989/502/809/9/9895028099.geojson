@@ -9,6 +9,18 @@
     "geom:bbox":"44.76712,41.23116,44.76712,41.23116",
     "geom:latitude":41.23116,
     "geom:longitude":44.76712,
+    "gn:admin1_code":"68",
+    "gn:asciiname":"Khuldara",
+    "gn:country_code":"GE",
+    "gn:dem":540,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12109862,
+    "gn:latitude":41.23116,
+    "gn:longitude":44.76712,
+    "gn:modification_date":"2019-12-06",
+    "gn:name":"Khuldara",
+    "gn:timezone":"Asia/Tbilisi",
     "iso:country":"GE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108691331 (Marneuli), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12109862: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12109862"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895028099,
-    "wof:lastmodified":1795735070,
+    "wof:lastmodified":1795932512,
     "wof:name":"Khuldara",
     "wof:parent_id":1108691331,
     "wof:placetype":"locality",

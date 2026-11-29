@@ -9,6 +9,18 @@
     "geom:bbox":"44.5094,41.3802,44.5094,41.3802",
     "geom:latitude":41.3802,
     "geom:longitude":44.5094,
+    "gn:admin1_code":"68",
+    "gn:asciiname":"Bolnisi",
+    "gn:country_code":"GE",
+    "gn:dem":624,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":615420,
+    "gn:latitude":41.3802,
+    "gn:longitude":44.5094,
+    "gn:modification_date":"2019-12-03",
+    "gn:name":"Bolnisi",
+    "gn:timezone":"Asia/Tbilisi",
     "iso:country":"GE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108691259 (Bolnisi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 615420: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/615420"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895028014,
-    "wof:lastmodified":1795735070,
+    "wof:lastmodified":1795932512,
     "wof:name":"Bolnisi",
     "wof:parent_id":1108691259,
     "wof:placetype":"locality",

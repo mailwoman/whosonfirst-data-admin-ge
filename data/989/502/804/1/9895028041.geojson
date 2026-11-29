@@ -9,7 +9,19 @@
     "geom:bbox":"44.63474,41.67827,44.63474,41.67827",
     "geom:latitude":41.67827,
     "geom:longitude":44.63474,
+    "gn:admin1_code":"51",
+    "gn:asciiname":"Betania",
+    "gn:country_code":"GE",
+    "gn:dem":1180,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12109750,
+    "gn:latitude":41.67827,
+    "gn:longitude":44.63474,
+    "gn:modification_date":"2026-05-16",
+    "gn:name":"Betania",
     "gn:population":30,
+    "gn:timezone":"Asia/Tbilisi",
     "iso:country":"GE",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 1108805945 (Tbilisi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12109750: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12109750"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +71,7 @@
         }
     ],
     "wof:id":9895028041,
-    "wof:lastmodified":1795735070,
+    "wof:lastmodified":1795932512,
     "wof:name":"Betania",
     "wof:parent_id":1108805945,
     "wof:placetype":"locality",
